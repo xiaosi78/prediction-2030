@@ -1,4 +1,4 @@
-"""The Funniest 2030 Prediction in One Line — entry writer."""
+"""2030 prediction: the buses change, the grandmas do not."""
 
 import os
 import stat
